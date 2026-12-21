@@ -1,8 +1,8 @@
 # Laetoly — Web CAD · CAM · Control for Desktop CNC & Laser
 
-Design, 3D simulate, and carve directly in your browser. Built for GRBL & FluidNC desktop CNC routers and laser engravers.
+Design, 3D simulate, and carve directly in your browser. Built for GRBL desktop CNC routers and laser engravers.
 
-- **Official Website & App:** https://laetoly.com/?utm_source=github
+- **Official Website & App:** https://laetoly.com
 - **Community, Support & Bug Reports (Discord):** https://discord.gg/dKyF27FGpY
 - **Video Tutorials (YouTube):** https://www.youtube.com/@LaetolyOfficial
 - **Updates & Changelog (X):** https://x.com/laetoly
